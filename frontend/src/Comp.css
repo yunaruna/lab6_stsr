@@ -1,0 +1,10 @@
+.forsearcharea {
+  margin: 20px 24px 8px 24px;
+}
+
+.Cardstyle {
+  margin: 12px;
+  background: linear-gradient(135deg, #f6f9d2 0%, #e4f2c8 100%) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1) !important;
+}
